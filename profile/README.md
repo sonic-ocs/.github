@@ -70,7 +70,6 @@ The following guidelines should be followed while developing a SONiC-based NOS f
 | sonic-net/SONiC | OCS High Level Design | Open | Coherent | Lumentum | [#2269](https://github.com/sonic-net/SONiC/pull/2269) |
 | sonic-net/sonic-swss-common | Add STATE_DB table name definitions for OCS | Open | Coherent | Not recorded | [#1262](https://github.com/sonic-net/sonic-swss-common/pull/1262) |
 | sonic-net/sonic-buildimage | Add SONiC YANG files for OCS | Open | Coherent | Not recorded | [#31852](https://github.com/sonic-net/sonic-buildimage/pull/31852) |
-| sonic-net/sonic-buildimage | Add OCS device type in YANG device metadata | Open | Microsoft | Not recorded | [#23825](https://github.com/sonic-net/sonic-buildimage/pull/23825) |
 
 ## sonic-ocs Internal PRs and Design Documents
 
