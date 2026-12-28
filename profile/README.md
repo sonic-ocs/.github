@@ -68,7 +68,6 @@ The following guidelines should be followed while developing a SONiC-based NOS f
 | --- | --- | --- | --- | --- | --- |
 | opencomputeproject/SAI | Add SAI definitions for optical circuit switch | Merged | Coherent | Broadcom, Lumentum, Microsoft, Molex, PLVision | [#2229](https://github.com/opencomputeproject/SAI/pull/2229) |
 | sonic-net/sonic-buildimage | Skip tests on YANG files defined with "config false" | Merged | Coherent | Microsoft | [#29514](https://github.com/sonic-net/sonic-buildimage/pull/29514) |
-| sonic-net/SONiC | OCS High Level Design | Open | Coherent | Lumentum | [#2269](https://github.com/sonic-net/SONiC/pull/2269) |
 | sonic-net/sonic-swss-common | Add STATE_DB table name definitions for OCS | Open | Coherent | Not recorded | [#1262](https://github.com/sonic-net/sonic-swss-common/pull/1262) |
 | sonic-net/sonic-buildimage | Add SONiC YANG files for OCS | Open | Coherent | Not recorded | [#31852](https://github.com/sonic-net/sonic-buildimage/pull/31852) |
 
@@ -79,4 +78,3 @@ The following guidelines should be followed while developing a SONiC-based NOS f
 | sonic-ocs/sonic-swss-common | Add STATE_DB table name definitions for OCS | Merged | Coherent | Molex | [#1](https://github.com/sonic-ocs/sonic-swss-common/pull/1) |
 | sonic-ocs/sonic-buildimage | Add SONiC YANG files for OCS | Merged | Coherent | Molex | [#6](https://github.com/sonic-ocs/sonic-buildimage/pull/6) |
 | sonic-ocs/sonic-buildimage | Skip tests on YANG files defined with "config false" | Merged | Coherent | Molex | [#2](https://github.com/sonic-ocs/sonic-buildimage/pull/2) |
-| sonic-ocs/SONiC | SONiC-OCS Developer Guide | In progress | Molex | Not recorded | [Developer Guide](https://github.com/sonic-ocs/SONiC/blob/ocs-dev/doc/ocs/sonic-ocs-developer-guide.md) |
