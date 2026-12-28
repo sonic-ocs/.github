@@ -71,9 +71,9 @@ The following guidelines should be followed while developing a SONiC-based NOS f
 | sonic-net/sonic-swss-common | Add STATE_DB table name definitions for OCS | Open | Coherent | Not recorded | [#1262](https://github.com/sonic-net/sonic-swss-common/pull/1262) |
 | sonic-net/sonic-buildimage | Add SONiC YANG files for OCS | Open | Coherent | Not recorded | [#31852](https://github.com/sonic-net/sonic-buildimage/pull/31852) |
 
-## sonic-ocs Internal PRs and Design Documents
+## sonic-ocs Internal PRs
 
-| Repository | Summary | Status | Contributors | Reviewers | PR / Document Link |
+| Repository | Summary | Status | Contributors | Reviewers | PR Link |
 | --- | --- | --- | --- | --- | --- |
 | sonic-ocs/sonic-swss-common | Add STATE_DB table name definitions for OCS | Merged | Coherent | Molex | [#1](https://github.com/sonic-ocs/sonic-swss-common/pull/1) |
 | sonic-ocs/sonic-buildimage | Add SONiC YANG files for OCS | Merged | Coherent | Molex | [#6](https://github.com/sonic-ocs/sonic-buildimage/pull/6) |
