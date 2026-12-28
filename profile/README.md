@@ -76,13 +76,8 @@ The following guidelines should be followed while developing a SONiC-based NOS f
 
 | Repository | Summary | Status | Contributors | Reviewers | PR / Document Link |
 | --- | --- | --- | --- | --- | --- |
-| sonic-ocs/SAI | OCS SAI definitions, for working group review of upstream SAI #2229 | Open | Coherent | Not recorded | [#1](https://github.com/sonic-ocs/SAI/pull/1) |
-| sonic-ocs/SONiC | OCS High Level Design, for working group review | Open | Coherent | Not recorded | [#1](https://github.com/sonic-ocs/SONiC/pull/1) |
 | sonic-ocs/sonic-swss-common | Add STATE_DB table name definitions for OCS | Merged | Coherent | Molex | [#1](https://github.com/sonic-ocs/sonic-swss-common/pull/1) |
 | sonic-ocs/sonic-buildimage | Add SONiC YANG files for OCS | Merged | Coherent | Molex | [#6](https://github.com/sonic-ocs/sonic-buildimage/pull/6) |
 | sonic-ocs/sonic-buildimage | Add SONiC YANG files for OCS (earlier version) | Open | Coherent | Molex | [#3](https://github.com/sonic-ocs/sonic-buildimage/pull/3) |
 | sonic-ocs/sonic-buildimage | Skip tests on YANG files defined with "config false" | Merged | Coherent | Molex | [#2](https://github.com/sonic-ocs/sonic-buildimage/pull/2) |
-| sonic-ocs/sonic-buildimage | Add ocs-kvm CI on GitHub Actions | Merged | Molex | Not recorded | [#4](https://github.com/sonic-ocs/sonic-buildimage/pull/4) |
-| sonic-ocs/sonic-buildimage | Fix the KVM image retry in ocs-kvm CI | Merged | Molex | Not recorded | [#5](https://github.com/sonic-ocs/sonic-buildimage/pull/5) |
-| sonic-ocs/sonic-mgmt-common | Add SONiC YANG for OCS config and state | Open | Molex | Not recorded | [#1](https://github.com/sonic-ocs/sonic-mgmt-common/pull/1) |
 | sonic-ocs/SONiC | SONiC-OCS Developer Guide | In progress | Molex | Not recorded | [Developer Guide](https://github.com/sonic-ocs/SONiC/blob/ocs-dev/doc/ocs/sonic-ocs-developer-guide.md) |
