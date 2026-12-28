@@ -67,6 +67,7 @@ The following guidelines should be followed while developing a SONiC-based NOS f
 | Repository | Summary | Status | Contributors | Reviewers | PR Link |
 | --- | --- | --- | --- | --- | --- |
 | opencomputeproject/SAI | Add SAI definitions for optical circuit switch | Merged | Coherent | Broadcom, Lumentum, Microsoft, Molex, PLVision | [#2229](https://github.com/opencomputeproject/SAI/pull/2229) |
+| sonic-net/sonic-buildimage | Skip tests on YANG files defined with "config false" | Merged | Coherent | Microsoft | [#29514](https://github.com/sonic-net/sonic-buildimage/pull/29514) |
 | sonic-net/SONiC | OCS High Level Design | Open | Coherent | Lumentum | [#2269](https://github.com/sonic-net/SONiC/pull/2269) |
 | sonic-net/sonic-swss-common | Add STATE_DB table name definitions for OCS | Open | Coherent | Not recorded | [#1262](https://github.com/sonic-net/sonic-swss-common/pull/1262) |
 | sonic-net/sonic-buildimage | Add SONiC YANG files for OCS | Open | Coherent | Not recorded | [#31852](https://github.com/sonic-net/sonic-buildimage/pull/31852) |
